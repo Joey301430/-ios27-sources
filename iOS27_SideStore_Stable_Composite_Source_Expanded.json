@@ -1,0 +1,1590 @@
+{
+  "name": "iOS 27 综合稳定源",
+  "identifier": "com.chatgpt.ios27.stable-comprehensive",
+  "subtitle": "SideStore 兼容｜综合分类｜扩充候选版",
+  "description": "面向 iOS 27 的 SideStore/AltStore 综合源。仅收录核对过上游 IPA 地址和最低系统版本的稳定条目；不收录 alpha、beta、nightly。iOS 27 满足这些条目的最低系统版本要求，但不代表每个应用均已在所有 iOS 27 设备上实机测试。第三方修改版存在账号、隐私和服务条款风险；请逐项审阅。 本文件由已核对的上游目录条目整理；版本日期沿用上游目录记录。 本次合并扩充 50 个候选条目，总计 91 个。 条目来自上游 IPA 目录并按 Bundle ID 去重；并非逐个 iOS 27 实机安装测试，安装前请核对上游发布页。",
+  "iconURL": "https://github.com/KB01111.png",
+  "website": "https://github.com/KB01111/Sideload-Sources",
+  "tintColor": "0A84FF",
+  "apps": [
+    {
+      "name": "Delta",
+      "bundleIdentifier": "com.rileytestut.Delta",
+      "developerName": "Riley Testut",
+      "localizedDescription": "复古游戏模拟器：NES、SNES、N64、GB、GBA、NDS。 最低系统版本：iOS 14.0。此 IPA 来自上游项目发布地址；安装前请自行审阅项目与权限。",
+      "iconURL": "https://github.com/Riley Testut.png",
+      "category": "games",
+      "size": 87734964,
+      "versions": [
+        {
+          "version": "1.6",
+          "date": "2024-07-11T01:08:23Z",
+          "size": 87734964,
+          "downloadURL": "https://github.com/rileytestut/Delta/releases/download/v1.6/Delta_1_6.ipa",
+          "localizedDescription": "上游稳定发布版本 1.6；最低系统版本 iOS 14.0。",
+          "minOSVersion": "14.0"
+        }
+      ]
+    },
+    {
+      "name": "Provenance",
+      "bundleIdentifier": "org.provenance-emu.provenance",
+      "developerName": "Provenance Emu",
+      "localizedDescription": "多平台游戏模拟器前端。 最低系统版本：iOS 16.0。此 IPA 来自上游项目发布地址；安装前请自行审阅项目与权限。",
+      "iconURL": "https://github.com/Provenance Emu.png",
+      "category": "games",
+      "size": 1076407494,
+      "versions": [
+        {
+          "version": "3.3.0",
+          "date": "2026-03-14T02:17:44Z",
+          "size": 1076407494,
+          "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/3.3.0/Provenance-3.3.0-iOS.ipa",
+          "localizedDescription": "上游稳定发布版本 3.3.0；最低系统版本 iOS 16.0。",
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
+      "name": "UTM",
+      "bundleIdentifier": "com.utmapp.UTM",
+      "developerName": "UTM Team",
+      "localizedDescription": "虚拟机；此 HV 版本需要 JIT。 最低系统版本：iOS 15.0。此 IPA 来自上游项目发布地址；安装前请自行审阅项目与权限。",
+      "iconURL": "https://github.com/KB01111.png",
+      "category": "utilities",
+      "size": 150730267,
+      "versions": [
+        {
+          "version": "5.0.9",
+          "date": "2026-11-18T10:10:57Z",
+          "size": 150730267,
+          "downloadURL": "https://github.com/utmapp/UTM/releases/download/v5.0.9-2/UTM-HV.ipa",
+          "localizedDescription": "上游稳定发布版本 5.0.9；最低系统版本 iOS 15.0。",
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "UTM SE",
+      "bundleIdentifier": "com.utmapp.UTM-SE",
+      "developerName": "UTM Team",
+      "localizedDescription": "无需 JIT 的慢速虚拟机版本。 最低系统版本：iOS 15.0。此 IPA 来自上游项目发布地址；安装前请自行审阅项目与权限。",
+      "iconURL": "https://github.com/KB01111.png",
+      "category": "utilities",
+      "size": 237418770,
+      "versions": [
+        {
+          "version": "5.0.9",
+          "date": "2026-11-18T10:11:45Z",
+          "size": 237418770,
+          "downloadURL": "https://github.com/utmapp/UTM/releases/download/v5.0.9-2/UTM-SE.ipa",
+          "localizedDescription": "上游稳定发布版本 5.0.9；最低系统版本 iOS 15.0。",
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "PPSSPP",
+      "bundleIdentifier": "org.ppsspp.ppsspp",
+      "developerName": "Henrik Rydgard",
+      "localizedDescription": "PSP 模拟器。 最低系统版本：iOS 11.0。此 IPA 来自上游项目发布地址；安装前请自行审阅项目与权限。",
+      "iconURL": "https://github.com/Henrik Rydgard.png",
+      "category": "games",
+      "size": 31124277,
+      "versions": [
+        {
+          "version": "1.20.4",
+          "date": "2026-05-16T12:42:59Z",
+          "size": 31124277,
+          "downloadURL": "https://github.com/hrydgard/ppsspp/releases/download/v1.20.4/PPSSPP-iOS-v1.20.4.ipa",
+          "localizedDescription": "上游稳定发布版本 1.20.4；最低系统版本 iOS 11.0。",
+          "minOSVersion": "11.0"
+        }
+      ]
+    },
+    {
+      "name": "Pocket8",
+      "bundleIdentifier": "com.jevon.pocket8",
+      "developerName": "Jevon Lipsey",
+      "localizedDescription": "PICO-8 卡带运行器。 最低系统版本：iOS 15.0。此 IPA 来自上游项目发布地址；安装前请自行审阅项目与权限。",
+      "iconURL": "https://github.com/Jevon Lipsey.png",
+      "category": "games",
+      "size": 19479747,
+      "versions": [
+        {
+          "version": "1.6.2",
+          "date": "2026-01-22T23:33:34Z",
+          "size": 19479747,
+          "downloadURL": "https://github.com/jevonlipsey/pico-ios/releases/download/v1.6.2/pocket8.ipa",
+          "localizedDescription": "上游稳定发布版本 1.6.2；最低系统版本 iOS 15.0。",
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "iTorrent",
+      "bundleIdentifier": "com.xitrix.iTorrent2",
+      "developerName": "XITRIX",
+      "localizedDescription": "种子下载客户端；仅用于合法内容。 最低系统版本：iOS 16.0。此 IPA 来自上游项目发布地址；安装前请自行审阅项目与权限。",
+      "iconURL": "https://github.com/XITRIX.png",
+      "category": "utilities",
+      "size": 25073464,
+      "versions": [
+        {
+          "version": "2.3.0",
+          "date": "2026-12-01T13:25:01Z",
+          "size": 25073464,
+          "downloadURL": "https://github.com/XITRIX/iTorrent/releases/download/v2.3.0-1/iTorrent.ipa",
+          "localizedDescription": "上游稳定发布版本 2.3.0；最低系统版本 iOS 16.0。",
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
+      "name": "Feather",
+      "bundleIdentifier": "thewonderofyou.Feather",
+      "developerName": "Samara / khcrysalis",
+      "localizedDescription": "设备端 IPA 签名与安装工具。 最低系统版本：iOS 16.0。此 IPA 来自上游项目发布地址；安装前请自行审阅项目与权限。",
+      "iconURL": "https://github.com/Samara .png",
+      "category": "utilities",
+      "size": 14241853,
+      "versions": [
+        {
+          "version": "2.9.0",
+          "date": "2026-07-05T02:11:53Z",
+          "size": 14241853,
+          "downloadURL": "https://github.com/claration/feather/releases/download/v2.9.0/Feather.ipa",
+          "localizedDescription": "上游稳定发布版本 2.9.0；最低系统版本 iOS 16.0。",
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
+      "name": "StikDebug",
+      "bundleIdentifier": "com.stik.stikdebug",
+      "developerName": "StikDebug",
+      "localizedDescription": "调试与 JIT 辅助工具。 最低系统版本：iOS 17.4。此 IPA 来自上游项目发布地址；安装前请自行审阅项目与权限。",
+      "iconURL": "https://github.com/StikDebug.png",
+      "category": "developer",
+      "size": 16924687,
+      "versions": [
+        {
+          "version": "3.2.2",
+          "date": "2026-11-08T22:07:37Z",
+          "size": 16924687,
+          "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.2.2/StikDebug-3.2.2.ipa",
+          "localizedDescription": "上游稳定发布版本 3.2.2；最低系统版本 iOS 17.4。",
+          "minOSVersion": "17.4"
+        }
+      ]
+    },
+    {
+      "name": "Roam Control",
+      "bundleIdentifier": "com.roamcontrol",
+      "developerName": "Sean Howarth",
+      "localizedDescription": "iOS 27 定位/路线测试开发工具；需开发者模式及 LocalDevVPN。 最低系统版本：iOS 27.0。此 IPA 来自上游项目发布地址；安装前请自行审阅项目与权限。",
+      "iconURL": "https://github.com/Sean Howarth.png",
+      "category": "developer",
+      "size": 4627321,
+      "versions": [
+        {
+          "version": "0.9.9",
+          "date": "2026-11-25T10:26:52Z",
+          "size": 4627321,
+          "downloadURL": "https://github.com/seanhowarthdev/Roam-Control/releases/download/v0.9.9/RoamControl-0.9.9-Build105.ipa",
+          "localizedDescription": "上游稳定发布版本 0.9.9；最低系统版本 iOS 27.0。",
+          "minOSVersion": "27.0"
+        }
+      ]
+    },
+    {
+      "name": "Spotube 5 (Legacy)",
+      "bundleIdentifier": "oss.krtirtho.spotube.stable",
+      "developerName": "KRTirtho",
+      "localizedDescription": "开源音乐客户端旧版 5.x。 最低系统版本：iOS 14.0。此 IPA 来自上游项目发布地址；安装前请自行审阅项目与权限。",
+      "iconURL": "https://github.com/KRTirtho.png",
+      "category": "music",
+      "size": 34853093,
+      "versions": [
+        {
+          "version": "5.1.2",
+          "date": "2026-06-05T05:10:46Z",
+          "size": 34853093,
+          "downloadURL": "https://github.com/team-spotube/spotube/releases/download/v5.1.2/Spotube-iOS.ipa",
+          "localizedDescription": "上游稳定发布版本 5.1.2；最低系统版本 iOS 14.0。",
+          "minOSVersion": "14.0"
+        }
+      ]
+    },
+    {
+      "name": "Spotube 6",
+      "bundleIdentifier": "org.spotube.spotube.Spotube",
+      "developerName": "Spotube Team",
+      "localizedDescription": "开源音乐客户端 6.x。 最低系统版本：iOS 18.2。此 IPA 来自上游项目发布地址；安装前请自行审阅项目与权限。",
+      "iconURL": "https://github.com/KB01111.png",
+      "category": "music",
+      "size": 46848748,
+      "versions": [
+        {
+          "version": "6.1.0",
+          "date": "2026-12-01T08:58:44Z",
+          "size": 46848748,
+          "downloadURL": "https://github.com/team-spotube/spotube/releases/download/v6.1.0/Spotube-ios.ipa",
+          "localizedDescription": "上游稳定发布版本 6.1.0；最低系统版本 iOS 18.2。",
+          "minOSVersion": "18.2"
+        }
+      ]
+    },
+    {
+      "name": "Twitter/X Mods (NeoFreeBird)",
+      "bundleIdentifier": "com.atebits.Tweetie2",
+      "developerName": "NeoFreeBird contributors",
+      "localizedDescription": "修改版 X 客户端；会替换 App Store 版，存在账号/服务条款风险。 最低系统版本：iOS 15.0。此 IPA 来自上游项目发布地址；安装前请自行审阅项目与权限。",
+      "iconURL": "https://github.com/NeoFreeBird contributors.png",
+      "category": "social",
+      "size": 296052296,
+      "versions": [
+        {
+          "version": "7.4.0",
+          "date": "2026-11-30T17:48:50Z",
+          "size": 296052296,
+          "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v7.4.0/NeoFreeBird-sideloaded-X_7.4.0_12.46.1.ipa",
+          "localizedDescription": "上游稳定发布版本 7.4.0；最低系统版本 iOS 15.0。",
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "PojavLauncher",
+      "bundleIdentifier": "net.kdt.pojavlauncher",
+      "developerName": "PojavLauncherTeam",
+      "localizedDescription": "Minecraft Java 版启动器；需要 JIT 才能获得较好性能。 最低系统版本：iOS 12.2。此 IPA 来自上游项目发布地址；安装前请自行审阅项目与权限。",
+      "iconURL": "https://github.com/PojavLauncherTeam.png",
+      "category": "games",
+      "size": 108175347,
+      "versions": [
+        {
+          "version": "2.2",
+          "date": "2023-05-06T20:56:25Z",
+          "size": 108175347,
+          "downloadURL": "https://github.com/PojavLauncherTeam/PojavLauncher_iOS/releases/download/v2.2/net.kdt.pojavlauncher-2.2-ios.ipa",
+          "localizedDescription": "上游稳定发布版本 2.2；最低系统版本 iOS 12.2。",
+          "minOSVersion": "12.2"
+        }
+      ]
+    },
+    {
+      "name": "LBox",
+      "bundleIdentifier": "Lolendor.LBox",
+      "developerName": "Lolendor",
+      "localizedDescription": "LiveContainer 配套管理工具。 最低系统版本：iOS 17.6。此 IPA 来自上游项目发布地址；安装前请自行审阅项目与权限。",
+      "iconURL": "https://github.com/Lolendor.png",
+      "category": "utilities",
+      "size": 614768,
+      "versions": [
+        {
+          "version": "1.2",
+          "date": "2025-12-08T02:44:20Z",
+          "size": 614768,
+          "downloadURL": "https://github.com/Lolendor/LBox/releases/download/v1.2/LBox.ipa",
+          "localizedDescription": "上游稳定发布版本 1.2；最低系统版本 iOS 17.6。",
+          "minOSVersion": "17.6"
+        }
+      ]
+    },
+    {
+      "name": "Apollo (Patched)",
+      "bundleIdentifier": "com.christianselig.Apollo",
+      "developerName": "ichitaso",
+      "localizedDescription": "第三方修补版 Apollo；需自行配置 Reddit API 凭据。 最低系统版本：iOS 15.0。此 IPA 来自上游项目发布地址；安装前请自行审阅项目与权限。",
+      "iconURL": "https://github.com/ichitaso.png",
+      "category": "social",
+      "size": 71040706,
+      "versions": [
+        {
+          "version": "1.15.11-0.1.3",
+          "date": "2026-11-17T03:39:12Z",
+          "size": 71040706,
+          "downloadURL": "https://github.com/ichitaso/ApolloPatcher/releases/download/v0.1.3/Apollo-1.15.11_ApolloPatcher_0.1.3.ipa",
+          "localizedDescription": "上游稳定发布版本 1.15.11-0.1.3；最低系统版本 iOS 15.0。",
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "Cowabunga",
+      "bundleIdentifier": "com.leemin.Cowabunga",
+      "developerName": "leminlimez",
+      "localizedDescription": "系统定制工具；功能受系统版本限制。 最低系统版本：iOS 14.0。此 IPA 来自上游项目发布地址；安装前请自行审阅项目与权限。",
+      "iconURL": "https://github.com/leminlimez.png",
+      "category": "utilities",
+      "size": 16288960,
+      "versions": [
+        {
+          "version": "10.3.2",
+          "date": "2023-05-29T20:49:25Z",
+          "size": 16288960,
+          "downloadURL": "https://github.com/leminlimez/Cowabunga/releases/download/v10.3.2/Cowabunga.ipa",
+          "localizedDescription": "上游稳定发布版本 10.3.2；最低系统版本 iOS 14.0。",
+          "minOSVersion": "14.0"
+        }
+      ]
+    },
+    {
+      "name": "YouProEXTRA / YTKACE",
+      "bundleIdentifier": "com.google.ios.youtube",
+      "developerName": "mrdrvt99",
+      "localizedDescription": "修改版 YouTube；替换官方 YouTube，可能有账号及服务兼容风险。 最低系统版本：iOS 17.0。此 IPA 来自上游项目发布地址；安装前请自行审阅项目与权限。",
+      "iconURL": "https://github.com/mrdrvt99.png",
+      "category": "entertainment",
+      "size": 154843952,
+      "versions": [
+        {
+          "version": "21.47.6",
+          "date": "2026-12-02T20:50:50Z",
+          "size": 154843952,
+          "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytl-ipa7/YouTubePlus_21.47.6_6.0.1.ipa",
+          "localizedDescription": "上游稳定发布版本 21.47.6；最低系统版本 iOS 17.0。",
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
+      "name": "Paperback",
+      "bundleIdentifier": "dev.faizandurrani.moe.paperback.app",
+      "developerName": "Paperback-iOS",
+      "localizedDescription": "漫画阅读器；需自行添加合法来源。 最低系统版本：iOS 13.0。此 IPA 来自上游项目发布地址；安装前请自行审阅项目与权限。",
+      "iconURL": "https://github.com/KB01111.png",
+      "category": "books",
+      "size": 13597210,
+      "versions": [
+        {
+          "version": "0.8.11",
+          "date": "2025-05-20T13:56:35Z",
+          "size": 13597210,
+          "downloadURL": "https://github.com/Paperback-iOS/app/releases/download/v0.8.11-r2/Paperback.ipa",
+          "localizedDescription": "上游稳定发布版本 0.8.11；最低系统版本 iOS 13.0。",
+          "minOSVersion": "13.0"
+        }
+      ]
+    },
+    {
+      "name": "DebToIPA",
+      "bundleIdentifier": "net.sourceloc.DebToIPA",
+      "developerName": "sourcelocation",
+      "localizedDescription": "将 deb 包转换为 IPA 的工具。 最低系统版本：iOS 15.0。此 IPA 来自上游项目发布地址；安装前请自行审阅项目与权限。",
+      "iconURL": "https://github.com/sourcelocation.png",
+      "category": "developer",
+      "size": 1238055,
+      "versions": [
+        {
+          "version": "1.0.2",
+          "date": "2022-10-18T21:37:30Z",
+          "size": 1238055,
+          "downloadURL": "https://github.com/sourcelocation/DebToIPA/releases/download/1.1.1/DebToIPA-1.1.1.ipa",
+          "localizedDescription": "上游稳定发布版本 1.0.2；最低系统版本 iOS 15.0。",
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "ModMyIPA",
+      "bundleIdentifier": "com.powen.ModMyIPA",
+      "developerName": "powenn",
+      "localizedDescription": "IPA 管理/复制工具。 最低系统版本：iOS 14.0。此 IPA 来自上游项目发布地址；安装前请自行审阅项目与权限。",
+      "iconURL": "https://github.com/powenn.png",
+      "category": "utilities",
+      "size": 2447058,
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2022-10-26T07:34:08Z",
+          "size": 2447058,
+          "downloadURL": "https://github.com/powenn/ModMyIPA/releases/download/1.0.2/ModMyIPA-1.0.2.ipa",
+          "localizedDescription": "上游稳定发布版本 1.0；最低系统版本 iOS 14.0。",
+          "minOSVersion": "14.0"
+        }
+      ]
+    },
+    {
+      "name": "Azula",
+      "bundleIdentifier": "Lilliana.AzulaApp",
+      "developerName": "Paisseon",
+      "localizedDescription": "设备端注入/修改工具。 最低系统版本：iOS 14.0。此 IPA 来自上游项目发布地址；安装前请自行审阅项目与权限。",
+      "iconURL": "https://github.com/Paisseon.png",
+      "category": "developer",
+      "size": 1532047,
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2023-03-16T20:43:47Z",
+          "size": 1532047,
+          "downloadURL": "https://github.com/Paisseon/Azula/releases/download/v1.0.1/Azula.ipa",
+          "localizedDescription": "上游稳定发布版本 1.0；最低系统版本 iOS 14.0。",
+          "minOSVersion": "14.0"
+        }
+      ]
+    },
+    {
+      "name": "AppDB",
+      "bundleIdentifier": "it.ned.appdb-ios",
+      "developerName": "n3d1117",
+      "localizedDescription": "appdb.to 客户端。 最低系统版本：iOS 12.0。此 IPA 来自上游项目发布地址；安装前请自行审阅项目与权限。",
+      "iconURL": "https://github.com/n3d1117.png",
+      "category": "utilities",
+      "size": 23229778,
+      "versions": [
+        {
+          "version": "1.1.6",
+          "date": "2023-08-24T09:47:30Z",
+          "size": 23229778,
+          "downloadURL": "https://github.com/n3d1117/appdb/releases/download/v1.1.6/appdb-v1.1.6-stev3fvcks.ipa",
+          "localizedDescription": "上游稳定发布版本 1.1.6；最低系统版本 iOS 12.0。",
+          "minOSVersion": "12.0"
+        }
+      ]
+    },
+    {
+      "name": "Mirarr",
+      "bundleIdentifier": "com.example.Mirarr",
+      "developerName": "mirarr-app",
+      "localizedDescription": "影视客户端；播放内容取决于用户配置的合法来源。 最低系统版本：iOS 13.0。此 IPA 来自上游项目发布地址；安装前请自行审阅项目与权限。",
+      "iconURL": "https://github.com/mirarr-app.png",
+      "category": "entertainment",
+      "size": 11733270,
+      "versions": [
+        {
+          "version": "3.3.5",
+          "date": "2026-12-02T06:49:37Z",
+          "size": 11733270,
+          "downloadURL": "https://github.com/mirarr-app/mirarr/releases/download/3.3.5/mirarr.ipa",
+          "localizedDescription": "上游稳定发布版本 3.3.5；最低系统版本 iOS 13.0。",
+          "minOSVersion": "13.0"
+        }
+      ]
+    },
+    {
+      "name": "AerioTV",
+      "bundleIdentifier": "app.molinete.aerio",
+      "developerName": "jonzey231",
+      "localizedDescription": "IPTV 播放器；需要用户自己的合法播放列表。 最低系统版本：iOS 18.0。此 IPA 来自上游项目发布地址；安装前请自行审阅项目与权限。",
+      "iconURL": "https://github.com/jonzey231.png",
+      "category": "entertainment",
+      "size": 24910598,
+      "versions": [
+        {
+          "version": "1.8.45",
+          "date": "2026-11-16T15:34:03Z",
+          "size": 24910598,
+          "downloadURL": "https://github.com/jonzey231/AerioTV/releases/download/v1.8.45/Aerio_iOS_1.8.45.ipa",
+          "localizedDescription": "上游稳定发布版本 1.8.45；最低系统版本 iOS 18.0。",
+          "minOSVersion": "18.0"
+        }
+      ]
+    },
+    {
+      "name": "TwitchMods",
+      "bundleIdentifier": "tv.twitch",
+      "developerName": "gunnerkidBT",
+      "localizedDescription": "修改版 Twitch；替换官方版，存在账号/服务兼容风险。 最低系统版本：iOS 16.4。此 IPA 来自上游项目发布地址；安装前请自行审阅项目与权限。",
+      "iconURL": "https://github.com/gunnerkidBT.png",
+      "category": "entertainment",
+      "size": 187050211,
+      "versions": [
+        {
+          "version": "32.3",
+          "date": "2026-12-06T06:10:24Z",
+          "size": 187050211,
+          "downloadURL": "https://github.com/gunnerkidBT/TwitchAdBlock/releases/download/v32.3-0.1.31/tv.twitch-32.3-TwitchAdBlock-0.1.31-no-plugins.ipa",
+          "localizedDescription": "上游稳定发布版本 32.3；最低系统版本 iOS 16.4。",
+          "minOSVersion": "16.4"
+        }
+      ]
+    },
+    {
+      "name": "Discord Mods (Unbound)",
+      "bundleIdentifier": "com.hammerandchisel.discord",
+      "developerName": "marioparaschiv",
+      "localizedDescription": "修改版 Discord；服务更新可能导致失效。 最低系统版本：iOS 16.0。此 IPA 来自上游项目发布地址；安装前请自行审阅项目与权限。",
+      "iconURL": "https://github.com/marioparaschiv.png",
+      "category": "social",
+      "size": 85569830,
+      "versions": [
+        {
+          "version": "355.0_1.13.1",
+          "date": "2026-11-28T13:33:28Z",
+          "size": 85569830,
+          "downloadURL": "https://github.com/marioparaschiv/unbound/releases/download/loader-latest/Unbound.ipa",
+          "localizedDescription": "上游稳定发布版本 355.0_1.13.1；最低系统版本 iOS 16.0。",
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
+      "name": "MusicDL",
+      "bundleIdentifier": "com.guohuiyuan.musicdl",
+      "developerName": "guohuiyuan",
+      "localizedDescription": "多源音乐搜索/下载工具；仅用于有权访问或下载的内容。 最低系统版本：iOS 13.0。此 IPA 来自上游项目发布地址；安装前请自行审阅项目与权限。",
+      "iconURL": "https://github.com/guohuiyuan.png",
+      "category": "music",
+      "size": 15530502,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-05T15:36:24Z",
+          "size": 15530502,
+          "downloadURL": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.9/music-dl-ios-unsigned.ipa",
+          "localizedDescription": "上游稳定发布版本 1.0.0；最低系统版本 iOS 13.0。",
+          "minOSVersion": "13.0"
+        }
+      ]
+    },
+    {
+      "name": "TwinDesk",
+      "bundleIdentifier": "com.twindesk.ios",
+      "developerName": "InukaAsith",
+      "localizedDescription": "手机与电脑协同工具。 最低系统版本：iOS 16.0。此 IPA 来自上游项目发布地址；安装前请自行审阅项目与权限。",
+      "iconURL": "https://github.com/InukaAsith.png",
+      "category": "utilities",
+      "size": 4315769,
+      "versions": [
+        {
+          "version": "3.3.3",
+          "date": "2026-12-04T01:47:23Z",
+          "size": 4315769,
+          "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.3/TwinDesk.ipa",
+          "localizedDescription": "上游稳定发布版本 3.3.3；最低系统版本 iOS 16.0。",
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
+      "name": "Aidoku",
+      "bundleIdentifier": "app.aidoku.Aidoku",
+      "developerName": "Aidoku",
+      "localizedDescription": "漫画阅读器；需自行添加合法来源。 最低系统版本：iOS 15.0。此 IPA 来自上游项目发布地址；安装前请自行审阅项目与权限。",
+      "iconURL": "https://github.com/Aidoku.png",
+      "category": "books",
+      "size": 15039389,
+      "versions": [
+        {
+          "version": "0.9.1",
+          "date": "2026-11-30T19:57:32Z",
+          "size": 15039389,
+          "downloadURL": "https://github.com/Aidoku/Aidoku/releases/download/v0.9.1/Aidoku.ipa",
+          "localizedDescription": "上游稳定发布版本 0.9.1；最低系统版本 iOS 15.0。",
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "Husk",
+      "bundleIdentifier": "com.husk.app",
+      "developerName": "Leviidev",
+      "localizedDescription": "iOS 上运行 Android 环境的实验性工具。 最低系统版本：iOS 15.5。此 IPA 来自上游项目发布地址；安装前请自行审阅项目与权限。",
+      "iconURL": "https://github.com/Leviidev.png",
+      "category": "games",
+      "size": 142303569,
+      "versions": [
+        {
+          "version": "3.4",
+          "date": "2026-11-05T03:33:53Z",
+          "size": 142303569,
+          "downloadURL": "https://github.com/Leviidev/Husk/releases/download/3.4/Husk.ipa",
+          "localizedDescription": "上游稳定发布版本 3.4；最低系统版本 iOS 15.5。",
+          "minOSVersion": "15.5"
+        }
+      ]
+    },
+    {
+      "name": "Madeira",
+      "bundleIdentifier": "com.willfaust.madeora",
+      "developerName": "willfaust",
+      "localizedDescription": "通过 FEX/Wine 运行 x86-64 Windows 游戏的实验工具。 最低系统版本：iOS 18.0。此 IPA 来自上游项目发布地址；安装前请自行审阅项目与权限。",
+      "iconURL": "https://github.com/willfaust.png",
+      "category": "games",
+      "size": 186400561,
+      "versions": [
+        {
+          "version": "0.2.0",
+          "date": "2026-11-04T03:29:04Z",
+          "size": 186400561,
+          "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.2.0/Madeira-0.2.0.ipa",
+          "localizedDescription": "上游稳定发布版本 0.2.0；最低系统版本 iOS 18.0。",
+          "minOSVersion": "18.0"
+        }
+      ]
+    },
+    {
+      "name": "GuoApp",
+      "bundleIdentifier": "com.yingshib.xg",
+      "developerName": "Xanerix",
+      "localizedDescription": "社区维护的 iOS 应用。 最低系统版本：iOS 15.5。此 IPA 来自上游项目发布地址；安装前请自行审阅项目与权限。",
+      "iconURL": "https://github.com/Xanerix.png",
+      "category": "utilities",
+      "size": 49682434,
+      "versions": [
+        {
+          "version": "2.0.6",
+          "date": "2026-12-02T03:56:28Z",
+          "size": 49682434,
+          "downloadURL": "https://github.com/Xanerix/guoapp/releases/download/app-v2.0.6-118/guoapp-2.0.6%2B118-ios-unsigned.ipa",
+          "localizedDescription": "上游稳定发布版本 2.0.6；最低系统版本 iOS 15.5。",
+          "minOSVersion": "15.5"
+        }
+      ]
+    },
+    {
+      "name": "AltStore Classic",
+      "bundleIdentifier": "com.rileytestut.AltStore",
+      "developerName": "Riley Testut / AltStore",
+      "localizedDescription": "AltStore 官方经典版。 最低系统版本：iOS 17.4。此 IPA 来自上游项目发布地址；安装前请自行审阅项目与权限。",
+      "iconURL": "https://github.com/KB01111.png",
+      "category": "utilities",
+      "size": 40616419,
+      "versions": [
+        {
+          "version": "2.3.1",
+          "date": "2026-09-30T22:08:53Z",
+          "size": 40616419,
+          "downloadURL": "https://github.com/altstoreio/AltStore/releases/download/v2.3/AltStore_Classic_Notarized_2_3.ipa",
+          "localizedDescription": "上游稳定发布版本 2.3.1；最低系统版本 iOS 17.4。",
+          "minOSVersion": "17.4"
+        }
+      ]
+    },
+    {
+      "name": "SideInstaller",
+      "bundleIdentifier": "com.frizzlem.sideinstaller",
+      "developerName": "FrizzleM",
+      "localizedDescription": "在设备端安装 SideStore 的辅助工具。 最低系统版本：iOS 17.4。此 IPA 来自上游项目发布地址；安装前请自行审阅项目与权限。",
+      "iconURL": "https://github.com/FrizzleM.png",
+      "category": "utilities",
+      "size": 11996821,
+      "versions": [
+        {
+          "version": "2.4.1",
+          "date": "2026-12-04T08:36:13Z",
+          "size": 11996821,
+          "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.4.1/SideInstaller.ipa",
+          "localizedDescription": "上游稳定发布版本 2.4.1；最低系统版本 iOS 17.4。",
+          "minOSVersion": "17.4"
+        }
+      ]
+    },
+    {
+      "name": "Henge",
+      "bundleIdentifier": "com.henge.app",
+      "developerName": "Leviidev",
+      "localizedDescription": "实验性 macOS 虚拟化环境。 最低系统版本：iOS 17.0。此 IPA 来自上游项目发布地址；安装前请自行审阅项目与权限。",
+      "iconURL": "https://github.com/Leviidev.png",
+      "category": "utilities",
+      "size": 9036911,
+      "versions": [
+        {
+          "version": "0.3.0",
+          "date": "2026-11-10T23:53:38Z",
+          "size": 9036911,
+          "downloadURL": "https://github.com/Leviidev/Henge/releases/download/0.3/Henge.ipa",
+          "localizedDescription": "上游稳定发布版本 0.3.0；最低系统版本 iOS 17.0。",
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
+      "name": "Breeze",
+      "bundleIdentifier": "com.zephyr.breeze",
+      "developerName": "Breeze Project",
+      "localizedDescription": "漫画阅读器，支持插件来源。 最低系统版本：iOS 15.0。此 IPA 来自上游项目发布地址；安装前请自行审阅项目与权限。",
+      "iconURL": "https://github.com/KB01111.png",
+      "category": "books",
+      "size": 28853719,
+      "versions": [
+        {
+          "version": "3.1.3",
+          "date": "2026-12-06T05:42:29Z",
+          "size": 28853719,
+          "downloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.1.3/Breeze-iOS-v3.1.3.ipa",
+          "localizedDescription": "上游稳定发布版本 3.1.3；最低系统版本 iOS 15.0。",
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "Reynard Browser",
+      "bundleIdentifier": "com.minh-ton.Reynard",
+      "developerName": "minh-ton",
+      "localizedDescription": "基于 Gecko 的浏览器。 最低系统版本：iOS 13.0。此 IPA 来自上游项目发布地址；安装前请自行审阅项目与权限。",
+      "iconURL": "https://github.com/minh-ton.png",
+      "category": "utilities",
+      "size": 115436079,
+      "versions": [
+        {
+          "version": "0.24.3",
+          "date": "2026-12-06T23:57:57Z",
+          "size": 115436079,
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.24.3/Reynard.ipa",
+          "localizedDescription": "上游稳定发布版本 0.24.3；最低系统版本 iOS 13.0。",
+          "minOSVersion": "13.0"
+        }
+      ]
+    },
+    {
+      "name": "Code App",
+      "bundleIdentifier": "thebaselab.VS-Code",
+      "developerName": "thebaselab",
+      "localizedDescription": "代码编辑器，含终端与语言运行环境。 最低系统版本：iOS 16.0。此 IPA 来自上游项目发布地址；安装前请自行审阅项目与权限。",
+      "iconURL": "https://github.com/thebaselab.png",
+      "category": "developer",
+      "size": 386723038,
+      "versions": [
+        {
+          "version": "1.12.4",
+          "date": "2026-11-23T10:08:11Z",
+          "size": 386723038,
+          "downloadURL": "https://github.com/thebaselab/codeapp/releases/download/1.12.4/Code.ipa",
+          "localizedDescription": "上游稳定发布版本 1.12.4；最低系统版本 iOS 16.0。",
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
+      "name": "BHInstagram",
+      "bundleIdentifier": "com.burbn.instagram",
+      "developerName": "BandarHL",
+      "localizedDescription": "修改版 Instagram；替换官方版，存在账号/服务兼容风险。 最低系统版本：iOS 15.1。此 IPA 来自上游项目发布地址；安装前请自行审阅项目与权限。",
+      "iconURL": "https://github.com/BandarHL.png",
+      "category": "social",
+      "size": 228416558,
+      "versions": [
+        {
+          "version": "1.2",
+          "date": "2025-05-14T03:04:51Z",
+          "size": 228416558,
+          "downloadURL": "https://github.com/BandarHL/BHInstagram/releases/download/1.2/bhinsta_sideloaded.ipa",
+          "localizedDescription": "上游稳定发布版本 1.2；最低系统版本 iOS 15.1。",
+          "minOSVersion": "15.1"
+        }
+      ]
+    },
+    {
+      "name": "FullGram",
+      "bundleIdentifier": "com.shermanko.FullGram",
+      "developerName": "shermanko",
+      "localizedDescription": "非官方 Telegram 客户端；插件可执行代码，账号与隐私风险较高。 最低系统版本：iOS 15.0。此 IPA 来自上游项目发布地址；安装前请自行审阅项目与权限。",
+      "iconURL": "https://github.com/shermanko.png",
+      "category": "social",
+      "size": 83210313,
+      "versions": [
+        {
+          "version": "13.3-3861",
+          "date": "2026-12-05T19:50:35Z",
+          "size": 83210313,
+          "downloadURL": "https://github.com/shermanko/FullGram/releases/download/build-3861/Telegram.ipa",
+          "localizedDescription": "上游稳定发布版本 13.3-3861；最低系统版本 iOS 15.0。",
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "LiveContainer",
+      "bundleIdentifier": "com.kdt.livecontainer",
+      "developerName": "LiveContainer Team",
+      "localizedDescription": "Run sideloaded apps inside a container 最低系统版本：iOS 15.0。IPA 下载地址来自上游项目目录，安装前建议核对发布页。",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "3.8.0",
+          "date": "2026-12-07T00:00:00Z",
+          "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/3.8.0/LiveContainer.ipa",
+          "localizedDescription": "上游目录记录版本 3.8.0；最低系统版本 iOS 15.0。",
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "Angel Aura Amethyst",
+      "bundleIdentifier": "org.angelauramc.amethyst",
+      "developerName": "AngelAuraMC",
+      "localizedDescription": "Minecraft Java Edition launcher for iOS 最低系统版本：iOS 14.0。IPA 下载地址来自上游项目目录，安装前建议核对发布页。",
+      "category": "games",
+      "versions": [
+        {
+          "version": "1.0.9212a18",
+          "date": "2026-12-07T00:00:00Z",
+          "downloadURL": "https://alt.crystall1ne.dev/resources/amethyst/9212a18/org.angelauramc.amethyst-1.0-ios.ipa",
+          "localizedDescription": "上游目录记录版本 1.0.9212a18；最低系统版本 iOS 14.0。",
+          "minOSVersion": "14.0"
+        }
+      ]
+    },
+    {
+      "name": "RetroArch",
+      "bundleIdentifier": "com.libretro.RetroArchiOS11",
+      "developerName": "Libretro",
+      "localizedDescription": "Cross-platform frontend for emulation 最低系统版本：iOS 12.0。IPA 下载地址来自上游项目目录，安装前建议核对发布页。",
+      "category": "games",
+      "versions": [
+        {
+          "version": "1.22.2",
+          "date": "2026-12-07T00:00:00Z",
+          "downloadURL": "https://buildbot.libretro.com/stable/1.22.2/apple/ios-arm64/RetroArch.ipa",
+          "localizedDescription": "上游目录记录版本 1.22.2；最低系统版本 iOS 12.0。",
+          "minOSVersion": "12.0"
+        }
+      ]
+    },
+    {
+      "name": "osu!",
+      "bundleIdentifier": "sh.ppy.osulazer",
+      "developerName": "osu! team & contributors",
+      "localizedDescription": "Free-to-win rhythm game 最低系统版本：iOS 13.4。IPA 下载地址来自上游项目目录，安装前建议核对发布页。",
+      "category": "games",
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2026-12-07T00:00:00Z",
+          "downloadURL": "https://github.com/ppy/osu/releases/download/2026.804.2-lazer/osu.iOS.ipa",
+          "localizedDescription": "上游目录记录版本 1.0；最低系统版本 iOS 13.4。",
+          "minOSVersion": "13.4"
+        }
+      ]
+    },
+    {
+      "name": "NOOP",
+      "bundleIdentifier": "com.noopapp.noop",
+      "developerName": "NoopApp",
+      "localizedDescription": "Read your own WHOOP strap, fully offline. 最低系统版本：iOS 17.0。IPA 下载地址来自上游项目目录，安装前建议核对发布页。",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "12.0.0",
+          "date": "2026-12-07T00:00:00Z",
+          "downloadURL": "https://github.com/ryanbr/noop/releases/download/v12.0.0/NOOP-ios-unsigned-v12.0.0.ipa",
+          "localizedDescription": "上游目录记录版本 12.0.0；最低系统版本 iOS 17.0。",
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
+      "name": "Nyora",
+      "bundleIdentifier": "com.nyora.ios",
+      "developerName": "Nyora Manga",
+      "localizedDescription": "Modern manga and comics reader 最低系统版本：iOS 18.0。IPA 下载地址来自上游项目目录，安装前建议核对发布页。",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "2.7.3",
+          "date": "2026-12-07T00:00:00Z",
+          "downloadURL": "https://github.com/Nyora-Manga/nyora-ios/releases/download/v2.7.3/Nyora-2.7.3.ipa",
+          "localizedDescription": "上游目录记录版本 2.7.3；最低系统版本 iOS 18.0。",
+          "minOSVersion": "18.0"
+        }
+      ]
+    },
+    {
+      "name": "Stremio",
+      "bundleIdentifier": "com.stremio.pal",
+      "developerName": "Stremio",
+      "localizedDescription": "Extensible media center 最低系统版本：iOS 13.0。IPA 下载地址来自上游项目目录，安装前建议核对发布页。",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "2.0.7",
+          "date": "2026-12-07T00:00:00Z",
+          "downloadURL": "https://dl.strem.io/apple/2.0.7b22/ios/stremio_iOS.ipa",
+          "localizedDescription": "上游目录记录版本 2.0.7；最低系统版本 iOS 13.0。",
+          "minOSVersion": "13.0"
+        }
+      ]
+    },
+    {
+      "name": "Sable",
+      "bundleIdentifier": "moe.sable.client",
+      "developerName": "Sable contributors",
+      "localizedDescription": "Modern Matrix client 最低系统版本：iOS 16.0。IPA 下载地址来自上游项目目录，安装前建议核对发布页。",
+      "category": "social",
+      "versions": [
+        {
+          "version": "1.21.0",
+          "date": "2026-12-07T00:00:00Z",
+          "downloadURL": "https://github.com/SableClient/Sable/releases/download/v1.21.0/Sable-1.21.0-ios-arm64.ipa",
+          "localizedDescription": "上游目录记录版本 1.21.0；最低系统版本 iOS 16.0。",
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
+      "name": "MAME4iOS",
+      "bundleIdentifier": "com.yoshisuga.mame",
+      "developerName": "MAME4iOS contributors",
+      "localizedDescription": "Arcade emulator with TAS-friendly tools 最低系统版本：iOS 13.4。IPA 下载地址来自上游项目目录，安装前建议核对发布页。",
+      "category": "games",
+      "versions": [
+        {
+          "version": "2022.5",
+          "date": "2026-12-07T00:00:00Z",
+          "downloadURL": "https://github.com/yoshisuga/MAME4iOS/releases/download/2022.5/MAME4iOS-2022.5-250.ipa",
+          "localizedDescription": "上游目录记录版本 2022.5；最低系统版本 iOS 13.4。",
+          "minOSVersion": "13.4"
+        }
+      ]
+    },
+    {
+      "name": "SideStore",
+      "bundleIdentifier": "com.SideStore.SideStore",
+      "developerName": "SideStore Team",
+      "localizedDescription": "AltStore fork - no AltServer required 最低系统版本：iOS 14.0。IPA 下载地址来自上游项目目录，安装前建议核对发布页。",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.6.3",
+          "date": "2026-12-07T00:00:00Z",
+          "downloadURL": "https://github.com/SideStore/SideStore/releases/download/0.6.3/SideStore.ipa",
+          "localizedDescription": "上游目录记录版本 0.6.3；最低系统版本 iOS 14.0。",
+          "minOSVersion": "14.0"
+        }
+      ]
+    },
+    {
+      "name": "Spotube",
+      "bundleIdentifier": "oss.krtirtho.spotube",
+      "developerName": "KRTirtho (Spotube)",
+      "localizedDescription": "Open-source Spotify client 最低系统版本：iOS 14.0。IPA 下载地址来自上游项目目录，安装前建议核对发布页。",
+      "category": "music",
+      "versions": [
+        {
+          "version": "5.1.2",
+          "date": "2026-12-07T00:00:00Z",
+          "downloadURL": "https://github.com/KRTirtho/spotube/releases/download/v5.1.2/Spotube-iOS.ipa",
+          "localizedDescription": "上游目录记录版本 5.1.2；最低系统版本 iOS 14.0。",
+          "minOSVersion": "14.0"
+        }
+      ]
+    },
+    {
+      "name": "Misaka",
+      "bundleIdentifier": "com.straighttamago.misaka",
+      "developerName": "straight-tamago",
+      "localizedDescription": "iOS & tvOS customisation for KFD & MDC 最低系统版本：iOS 15.0。IPA 下载地址来自上游项目目录，安装前建议核对发布页。",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "8.2.4",
+          "date": "2026-12-07T00:00:00Z",
+          "downloadURL": "https://github.com/straight-tamago/misaka/releases/download/8.2.4/misaka-v8.2.4.ipa",
+          "localizedDescription": "上游目录记录版本 8.2.4；最低系统版本 iOS 15.0。",
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "Paperback",
+      "bundleIdentifier": "com.paperback.ios",
+      "developerName": "Paperback-iOS",
+      "localizedDescription": "Manga reader — extensions, tracking & downloads 最低系统版本：iOS 15.0。IPA 下载地址来自上游项目目录，安装前建议核对发布页。",
+      "category": "books",
+      "versions": [
+        {
+          "version": "0.8.11-r2",
+          "date": "2026-12-07T00:00:00Z",
+          "downloadURL": "https://github.com/Paperback-iOS/app/releases/download/v0.8.11-r2/Paperback.ipa",
+          "localizedDescription": "上游目录记录版本 0.8.11-r2；最低系统版本 iOS 15.0。",
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "Azula",
+      "bundleIdentifier": "com.paisseon.Azula",
+      "developerName": "Paisseon",
+      "localizedDescription": "Inject dylibs into IPAs on-device 最低系统版本：iOS 14.0。IPA 下载地址来自上游项目目录，安装前建议核对发布页。",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.1",
+          "date": "2026-12-07T00:00:00Z",
+          "downloadURL": "https://github.com/Paisseon/Azula/releases/download/v1.0.1/Azula.ipa",
+          "localizedDescription": "上游目录记录版本 1.0.1；最低系统版本 iOS 14.0。",
+          "minOSVersion": "14.0"
+        }
+      ]
+    },
+    {
+      "name": "AirCard-iOS",
+      "bundleIdentifier": "com.mak5er.aircard",
+      "developerName": "Mak5er",
+      "localizedDescription": "Apple Wallet card skins, passcode themes and wallpapers 最低系统版本：iOS 27.0。IPA 下载地址来自上游项目目录，安装前建议核对发布页。",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.3.2",
+          "date": "2026-12-07T00:00:00Z",
+          "downloadURL": "https://github.com/Mak5er/AirCard-iOS/releases/download/v1.3.2/AirCard-iOS.ipa",
+          "localizedDescription": "上游目录记录版本 1.3.2；最低系统版本 iOS 27.0。",
+          "minOSVersion": "27.0"
+        }
+      ]
+    },
+    {
+      "name": "AniBaka",
+      "bundleIdentifier": "ani.baka",
+      "developerName": "AniBakaBaka",
+      "localizedDescription": "Anime aggregation, media playback and danmaku client 最低系统版本：iOS 13.0。IPA 下载地址来自上游项目目录，安装前建议核对发布页。",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "5.2.3",
+          "date": "2026-12-07T00:00:00Z",
+          "downloadURL": "https://github.com/AniBakaBaka/AniBaka/releases/download/5.2.3%2B1020/baka-5.2.3%2B1020-ios-unsigned.ipa",
+          "localizedDescription": "上游目录记录版本 5.2.3；最低系统版本 iOS 13.0。",
+          "minOSVersion": "13.0"
+        }
+      ]
+    },
+    {
+      "name": "AnimeFlow",
+      "bundleIdentifier": "com.ligg.anime_flow",
+      "developerName": "openAnimeFlow",
+      "localizedDescription": "Anime video player with multiple data sources 最低系统版本：iOS 13.0。IPA 下载地址来自上游项目目录，安装前建议核对发布页。",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "2.6.4",
+          "date": "2026-12-07T00:00:00Z",
+          "downloadURL": "https://github.com/openAnimeFlow/AnimeFlow/releases/download/v2.6.4/AnimeFlow-ios-2.6.4.ipa",
+          "localizedDescription": "上游目录记录版本 2.6.4；最低系统版本 iOS 13.0。",
+          "minOSVersion": "13.0"
+        }
+      ]
+    },
+    {
+      "name": "Animeko",
+      "bundleIdentifier": "org.animeko.animeko",
+      "developerName": "open-ani",
+      "localizedDescription": "一站式弹幕追番平台 最低系统版本：iOS 14.0。IPA 下载地址来自上游项目目录，安装前建议核对发布页。",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "6.4.0",
+          "date": "2026-12-07T00:00:00Z",
+          "downloadURL": "https://github.com/open-ani/animeko/releases/download/v6.4.0/ani-6.4.0.ipa",
+          "localizedDescription": "上游目录记录版本 6.4.0；最低系统版本 iOS 14.0。",
+          "minOSVersion": "14.0"
+        }
+      ]
+    },
+    {
+      "name": "BCD",
+      "bundleIdentifier": "com.thebcd69.bcd",
+      "developerName": "thebcd69",
+      "localizedDescription": "Windows games on iPhone and iPad 最低系统版本：iOS 18.0。IPA 下载地址来自上游项目目录，安装前建议核对发布页。",
+      "category": "games",
+      "versions": [
+        {
+          "version": "0.1.600",
+          "date": "2026-12-07T00:00:00Z",
+          "downloadURL": "https://github.com/thebcd69/bcd-games/releases/download/v0.1.600/BCD.ipa",
+          "localizedDescription": "上游目录记录版本 0.1.600；最低系统版本 iOS 18.0。",
+          "minOSVersion": "18.0"
+        }
+      ]
+    },
+    {
+      "name": "Doer",
+      "bundleIdentifier": "com.naine.doer",
+      "developerName": "moliango",
+      "localizedDescription": "A native iOS client for Linux.do 最低系统版本：iOS 15.0。IPA 下载地址来自上游项目目录，安装前建议核对发布页。",
+      "category": "social",
+      "versions": [
+        {
+          "version": "1.8.6",
+          "date": "2026-12-07T00:00:00Z",
+          "downloadURL": "https://github.com/moliango/doer/releases/download/v1.8.6/doer-unsigned.ipa",
+          "localizedDescription": "上游目录记录版本 1.8.6；最低系统版本 iOS 15.0。",
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "DukeX",
+      "bundleIdentifier": "com.mafty.dukex",
+      "developerName": "Manic EMU Development Team",
+      "localizedDescription": "Original Xbox emulation for iOS 最低系统版本：iOS 16.0。IPA 下载地址来自上游项目目录，安装前建议核对发布页。",
+      "category": "games",
+      "versions": [
+        {
+          "version": "1.0.2",
+          "date": "2026-12-07T00:00:00Z",
+          "downloadURL": "https://github.com/MaftyManicEMU/DukeX/releases/download/v1.0.2/DukeX.v1.0.2.ipa",
+          "localizedDescription": "上游目录记录版本 1.0.2；最低系统版本 iOS 16.0。",
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
+      "name": "EhPanda",
+      "bundleIdentifier": "app.ehpanda",
+      "developerName": "EhPanda-Team",
+      "localizedDescription": "Unofficial E-Hentai App for iOS 最低系统版本：iOS 26.0。IPA 下载地址来自上游项目目录，安装前建议核对发布页。",
+      "category": "books",
+      "versions": [
+        {
+          "version": "2.8.1",
+          "date": "2026-12-07T00:00:00Z",
+          "downloadURL": "https://github.com/EhPanda-Team/EhPanda/releases/download/v2.8.1/EhPanda.ipa",
+          "localizedDescription": "上游目录记录版本 2.8.1；最低系统版本 iOS 26.0。",
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
+      "name": "Fathom",
+      "bundleIdentifier": "app.fathom.emulator",
+      "developerName": "Leviidev",
+      "localizedDescription": "x86-64 PC emulator for iOS 最低系统版本：iOS 18.0。IPA 下载地址来自上游项目目录，安装前建议核对发布页。",
+      "category": "games",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-07T00:00:00Z",
+          "downloadURL": "https://github.com/Leviidev/Fathom/releases/download/v1.0.0/Fathom.ipa",
+          "localizedDescription": "上游目录记录版本 1.0.0；最低系统版本 iOS 18.0。",
+          "minOSVersion": "18.0"
+        }
+      ]
+    },
+    {
+      "name": "Iridium",
+      "bundleIdentifier": "software.iridium",
+      "developerName": "intraducine",
+      "localizedDescription": "Experimental Windows-game runtime for iPhone and iPad 最低系统版本：iOS 18.0。IPA 下载地址来自上游项目目录，安装前建议核对发布页。",
+      "category": "games",
+      "versions": [
+        {
+          "version": "0.2.0",
+          "date": "2026-12-07T00:00:00Z",
+          "downloadURL": "https://github.com/intraducine/iridium/releases/download/v0.2.0/Iridium-unsigned.ipa",
+          "localizedDescription": "上游目录记录版本 0.2.0；最低系统版本 iOS 18.0。",
+          "minOSVersion": "18.0"
+        }
+      ]
+    },
+    {
+      "name": "Kazumi",
+      "bundleIdentifier": "com.example.kazumi",
+      "developerName": "Predidit",
+      "localizedDescription": "Anime streaming client with custom rules and danmaku 最低系统版本：iOS 13.0。IPA 下载地址来自上游项目目录，安装前建议核对发布页。",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "2.4.2",
+          "date": "2026-12-07T00:00:00Z",
+          "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.4.2/Kazumi_ios_2.4.2_no_sign.ipa",
+          "localizedDescription": "上游目录记录版本 2.4.2；最低系统版本 iOS 13.0。",
+          "minOSVersion": "13.0"
+        }
+      ]
+    },
+    {
+      "name": "KMusic",
+      "bundleIdentifier": "com.macxk.KMusic",
+      "developerName": "Mac-XK",
+      "localizedDescription": "基于 SwiftUI 的多源音乐聚合播放器 最低系统版本：iOS 14.0。IPA 下载地址来自上游项目目录，安装前建议核对发布页。",
+      "category": "music",
+      "versions": [
+        {
+          "version": "2.3.0",
+          "date": "2026-12-07T00:00:00Z",
+          "downloadURL": "https://github.com/Mac-XK/KMusic/releases/download/%E6%AD%8C%E4%B8%80%E5%88%802.3.0/_2.3.0_22.2.ipa",
+          "localizedDescription": "上游目录记录版本 2.3.0；最低系统版本 iOS 14.0。",
+          "minOSVersion": "14.0"
+        }
+      ]
+    },
+    {
+      "name": "Kumone",
+      "bundleIdentifier": "sb.moe.kumone",
+      "developerName": "missuo",
+      "localizedDescription": "原生 NetEase Cloud Music iOS 客户端 最低系统版本：iOS 16.0。IPA 下载地址来自上游项目目录，安装前建议核对发布页。",
+      "category": "music",
+      "versions": [
+        {
+          "version": "0.3.21",
+          "date": "2026-12-07T00:00:00Z",
+          "downloadURL": "https://github.com/missuo/kumone/releases/download/v0.3.21/Kumone-iOS-0.3.21.ipa",
+          "localizedDescription": "上游目录记录版本 0.3.21；最低系统版本 iOS 16.0。",
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
+      "name": "ManicEMU",
+      "bundleIdentifier": "com.aoshuang.manicemu",
+      "developerName": "Manic EMU Development Team",
+      "localizedDescription": "All-in-one retro game emulator for iOS 最低系统版本：iOS 15.0。IPA 下载地址来自上游项目目录，安装前建议核对发布页。",
+      "category": "games",
+      "versions": [
+        {
+          "version": "2.0.1",
+          "date": "2026-12-07T00:00:00Z",
+          "downloadURL": "https://github.com/Manic-EMU/ManicEMU/releases/download/v2.0.1/ManicEMU.v2.0.1.SideloadJIT.ipa",
+          "localizedDescription": "上游目录记录版本 2.0.1；最低系统版本 iOS 15.0。",
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "MiniWatts",
+      "bundleIdentifier": "org.zhaohe.MiniWatts",
+      "developerName": "ResistanceTo",
+      "localizedDescription": "Battery, charging and thermal instrument 最低系统版本：iOS 17.0。IPA 下载地址来自上游项目目录，安装前建议核对发布页。",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.5.1",
+          "date": "2026-12-07T00:00:00Z",
+          "downloadURL": "https://github.com/ResistanceTo/MiniWatts/releases/download/v1.5.1/MiniWatts-unsigned.ipa",
+          "localizedDescription": "上游目录记录版本 1.5.1；最低系统版本 iOS 17.0。",
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
+      "name": "MoviePilotLite",
+      "bundleIdentifier": "com.altman.moviepilot",
+      "developerName": "singleton-altman",
+      "localizedDescription": "MoviePilot mobile client 最低系统版本：iOS 15.0。IPA 下载地址来自上游项目目录，安装前建议核对发布页。",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.2.6",
+          "date": "2026-12-07T00:00:00Z",
+          "downloadURL": "https://github.com/singleton-altman/MoviePilotLite/releases/download/release-v1.2.6-2026-10-23/ios-v1.2.6-2026-10-23.ipa",
+          "localizedDescription": "上游目录记录版本 1.2.6；最低系统版本 iOS 15.0。",
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "Musly",
+      "bundleIdentifier": "com.dddevid.musly",
+      "developerName": "dddevid",
+      "localizedDescription": "Free Navidrome client & Subsonic music player 最低系统版本：iOS 15.0。IPA 下载地址来自上游项目目录，安装前建议核对发布页。",
+      "category": "music",
+      "versions": [
+        {
+          "version": "2.0.3",
+          "date": "2026-12-07T00:00:00Z",
+          "downloadURL": "https://github.com/dddevid/Musly/releases/download/v2.0.3/musly-ios.ipa",
+          "localizedDescription": "上游目录记录版本 2.0.3；最低系统版本 iOS 15.0。",
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "Novella",
+      "bundleIdentifier": "sh.celia.novella",
+      "developerName": "CELIA",
+      "localizedDescription": "轻书架第三方客户端 最低系统版本：iOS 16.4。IPA 下载地址来自上游项目目录，安装前建议核对发布页。",
+      "category": "books",
+      "versions": [
+        {
+          "version": "2.6.0",
+          "date": "2026-12-07T00:00:00Z",
+          "downloadURL": "https://github.com/celia-sh/Novella/releases/download/v2.6.0/Novella-2.6.0-release.ipa",
+          "localizedDescription": "上游目录记录版本 2.6.0；最低系统版本 iOS 16.4。",
+          "minOSVersion": "16.4"
+        }
+      ]
+    },
+    {
+      "name": "Opaline",
+      "bundleIdentifier": "com.verback.YTLite",
+      "developerName": "verback2308",
+      "localizedDescription": "YouTube client 最低系统版本：iOS 12.0。IPA 下载地址来自上游项目目录，安装前建议核对发布页。",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.12.0",
+          "date": "2026-12-07T00:00:00Z",
+          "downloadURL": "https://github.com/verback2308/Opaline/releases/download/1.12.0/Opaline_1.12.0.ipa",
+          "localizedDescription": "上游目录记录版本 1.12.0；最低系统版本 iOS 12.0。",
+          "minOSVersion": "12.0"
+        }
+      ]
+    },
+    {
+      "name": "Orchard",
+      "bundleIdentifier": "com.makr.orchard",
+      "developerName": "MakrSas",
+      "localizedDescription": "Apple Silicon macOS Ventura running inside an iPhone app 最低系统版本：iOS 16.0。IPA 下载地址来自上游项目目录，安装前建议核对发布页。",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.2",
+          "date": "2026-12-07T00:00:00Z",
+          "downloadURL": "https://github.com/MakrSas/orchard-ios/releases/download/v0.2/Orchard.ipa",
+          "localizedDescription": "上游目录记录版本 0.2；最低系统版本 iOS 16.0。",
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
+      "name": "PiliPlus",
+      "bundleIdentifier": "com.example.piliplus",
+      "developerName": "bggRGjQaUbCoE",
+      "localizedDescription": "Bilibili third-party client 最低系统版本：iOS 14.0。IPA 下载地址来自上游项目目录，安装前建议核对发布页。",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "2.1.6",
+          "date": "2026-12-07T00:00:00Z",
+          "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.1.6.2/PiliPlus_ios_2.1.6%2B5472.ipa",
+          "localizedDescription": "上游目录记录版本 2.1.6；最低系统版本 iOS 14.0。",
+          "minOSVersion": "14.0"
+        }
+      ]
+    },
+    {
+      "name": "Pixiv-SwiftUI",
+      "bundleIdentifier": "org.eu.eslzzyl.Pixiv-SwiftUI",
+      "developerName": "Eslzzyl",
+      "localizedDescription": "Pixiv third-party client 最低系统版本：iOS 17.0。IPA 下载地址来自上游项目目录，安装前建议核对发布页。",
+      "category": "social",
+      "versions": [
+        {
+          "version": "0.16.3",
+          "date": "2026-12-07T00:00:00Z",
+          "downloadURL": "https://github.com/Eslzzyl/Pixiv-SwiftUI/releases/download/v0.16.3/Pixiv-SwiftUI.ipa",
+          "localizedDescription": "上游目录记录版本 0.16.3；最低系统版本 iOS 17.0。",
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
+      "name": "Playport",
+      "bundleIdentifier": "dev.playport.app",
+      "developerName": "playportdev",
+      "localizedDescription": "PC games on your iPhone. Natively, no streaming. 最低系统版本：iOS 26.0。IPA 下载地址来自上游项目目录，安装前建议核对发布页。",
+      "category": "games",
+      "versions": [
+        {
+          "version": "0.4.0",
+          "date": "2026-12-07T00:00:00Z",
+          "downloadURL": "https://github.com/playportdev/playport/releases/download/v0.4.0/Playport-0.4.0.ipa",
+          "localizedDescription": "上游目录记录版本 0.4.0；最低系统版本 iOS 26.0。",
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
+      "name": "SceneBox",
+      "bundleIdentifier": "app.scenebox.SceneBox",
+      "developerName": "donbytyqi",
+      "localizedDescription": "Torrent streaming client 最低系统版本：iOS 18.0。IPA 下载地址来自上游项目目录，安装前建议核对发布页。",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.0.4",
+          "date": "2026-12-07T00:00:00Z",
+          "downloadURL": "https://github.com/donbytyqi/scenebox/releases/download/v1.0.4/SceneBox-1.0.4.ipa",
+          "localizedDescription": "上游目录记录版本 1.0.4；最低系统版本 iOS 18.0。",
+          "minOSVersion": "18.0"
+        }
+      ]
+    },
+    {
+      "name": "SpotiFLAC",
+      "bundleIdentifier": "com.zarz.spotiflac",
+      "developerName": "zarzet",
+      "localizedDescription": "FLAC downloader for iOS 最低系统版本：iOS 16.0。IPA 下载地址来自上游项目目录，安装前建议核对发布页。",
+      "category": "music",
+      "versions": [
+        {
+          "version": "5.2.6",
+          "date": "2026-12-07T00:00:00Z",
+          "downloadURL": "https://github.com/mornyeapp/Mornye/releases/download/v5.2.6/Mornye-v5.2.6-ios-unsigned.ipa",
+          "localizedDescription": "上游目录记录版本 5.2.6；最低系统版本 iOS 16.0。",
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
+      "name": "TiebaPure",
+      "bundleIdentifier": "dev.infinityf4p.tiebapure",
+      "developerName": "infinityf4p",
+      "localizedDescription": "基于 SwiftUI 的第三方百度贴吧客户端 最低系统版本：iOS 16.4。IPA 下载地址来自上游项目目录，安装前建议核对发布页。",
+      "category": "social",
+      "versions": [
+        {
+          "version": "1.4.15",
+          "date": "2026-12-07T00:00:00Z",
+          "downloadURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.4.15/TiebaPure-v1.4.15-unsigned.ipa",
+          "localizedDescription": "上游目录记录版本 1.4.15；最低系统版本 iOS 16.4。",
+          "minOSVersion": "16.4"
+        }
+      ]
+    },
+    {
+      "name": "Tsumiru",
+      "bundleIdentifier": "com.suwayomi.tachideskSorayomi",
+      "developerName": "Suwayomi",
+      "localizedDescription": "Native manga & manhwa reader for Suwayomi-Server 最低系统版本：iOS 14.0。IPA 下载地址来自上游项目目录，安装前建议核对发布页。",
+      "category": "books",
+      "versions": [
+        {
+          "version": "1.5.1",
+          "date": "2026-12-07T00:00:00Z",
+          "downloadURL": "https://github.com/Suwayomi/Suwayomi-Tsumiru/releases/download/v1.5.1/tsumiru-v1.5.1-ios.ipa",
+          "localizedDescription": "上游目录记录版本 1.5.1；最低系统版本 iOS 14.0。",
+          "minOSVersion": "14.0"
+        }
+      ]
+    },
+    {
+      "name": "VeneraNext",
+      "bundleIdentifier": "com.github.cyrilpeng.veneranext",
+      "developerName": "CyrilPeng",
+      "localizedDescription": "跨平台漫画阅读器 最低系统版本：iOS 14.0。IPA 下载地址来自上游项目目录，安装前建议核对发布页。",
+      "category": "books",
+      "versions": [
+        {
+          "version": "1.18.0",
+          "date": "2026-12-07T00:00:00Z",
+          "downloadURL": "https://github.com/CyrilPeng/Venera-Next/releases/download/v1.18.0/VeneraNext-ios-1.18.0%2B234.ipa",
+          "localizedDescription": "上游目录记录版本 1.18.0；最低系统版本 iOS 14.0。",
+          "minOSVersion": "14.0"
+        }
+      ]
+    },
+    {
+      "name": "ZhihuMinusMinus",
+      "bundleIdentifier": "com.huamu013.ZhihuMinusMinus",
+      "developerName": "huamurui",
+      "localizedDescription": "轻量、纯净的第三方知乎客户端 最低系统版本：iOS 15.1。IPA 下载地址来自上游项目目录，安装前建议核对发布页。",
+      "category": "social",
+      "versions": [
+        {
+          "version": "0.9.5",
+          "date": "2026-12-07T00:00:00Z",
+          "downloadURL": "https://github.com/huamurui/zhihu-minus-minus/releases/download/v0.9.5/zhihu-minus-minus-v0.9.5-unsigned.ipa",
+          "localizedDescription": "上游目录记录版本 0.9.5；最低系统版本 iOS 15.1。",
+          "minOSVersion": "15.1"
+        }
+      ]
+    },
+    {
+      "name": "Empo",
+      "bundleIdentifier": "sh.mateo.empo",
+      "developerName": "Mateo M.",
+      "localizedDescription": "Run RPG Maker and PSDK games on iPhone and iPad. 最低系统版本：iOS 26.0。IPA 下载地址来自上游项目目录，安装前建议核对发布页。",
+      "category": "games",
+      "versions": [
+        {
+          "version": "0.8.1",
+          "date": "2026-12-07T00:00:00Z",
+          "downloadURL": "https://github.com/mateo-m/empo-app/releases/download/v0.8.1/Empo-0.8.1-unsigned.ipa",
+          "localizedDescription": "上游目录记录版本 0.8.1；最低系统版本 iOS 26.0。",
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
+      "name": "Artemis",
+      "bundleIdentifier": "com.github.auties00.artemis",
+      "developerName": "Auties00",
+      "localizedDescription": "Alternative client for HIDIVE 最低系统版本：iOS 17.0。IPA 下载地址来自上游项目目录，安装前建议核对发布页。",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "3.0",
+          "date": "2026-12-07T00:00:00Z",
+          "downloadURL": "https://github.com/Auties00/Artemis/releases/download/3.0-19/Artemis.ipa",
+          "localizedDescription": "上游目录记录版本 3.0；最低系统版本 iOS 17.0。",
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
+      "name": "VortX",
+      "bundleIdentifier": "com.stremiox.app.native",
+      "developerName": "Mamaclapper",
+      "localizedDescription": "Stream movies and shows on iPhone and iPad. 最低系统版本：iOS 16.0。IPA 下载地址来自上游项目目录，安装前建议核对发布页。",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "0.5.5",
+          "date": "2026-12-07T00:00:00Z",
+          "downloadURL": "https://github.com/VortXTV/VortX/releases/download/v0.5.5/VortX-iOS-v0.5.5-ci.ipa",
+          "localizedDescription": "上游目录记录版本 0.5.5；最低系统版本 iOS 16.0。",
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
+      "name": "Geode",
+      "bundleIdentifier": "com.geode.launcher",
+      "developerName": "Geode SDK Team",
+      "localizedDescription": "Geometry Dash mod loader and launcher for iOS 最低系统版本：iOS 14.0。IPA 下载地址来自上游项目目录，安装前建议核对发布页。",
+      "category": "games",
+      "versions": [
+        {
+          "version": "1.5.5",
+          "date": "2026-12-07T00:00:00Z",
+          "downloadURL": "https://github.com/geode-sdk/ios-launcher/releases/download/v1.5.5/com.geode.launcher_1.5.5.ipa",
+          "localizedDescription": "上游目录记录版本 1.5.5；最低系统版本 iOS 14.0。",
+          "minOSVersion": "14.0"
+        }
+      ]
+    },
+    {
+      "name": "Fila",
+      "bundleIdentifier": "wiki.qaq.fila",
+      "developerName": "OwnGoal Studio",
+      "localizedDescription": "File manager with 7-Zip archive extraction 最低系统版本：iOS 15.0。IPA 下载地址来自上游项目目录，安装前建议核对发布页。",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.8.3",
+          "date": "2026-12-07T00:00:00Z",
+          "downloadURL": "https://github.com/owngoal-dev/Fila/releases/download/v0.8.3/Fila_0.8.3.ipa",
+          "localizedDescription": "上游目录记录版本 0.8.3；最低系统版本 iOS 15.0。",
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "FileManager",
+      "bundleIdentifier": "com.xsxs18.FileManager",
+      "developerName": "xsxs18",
+      "localizedDescription": "Secure local file manager with encrypted ZIPs 最低系统版本：iOS 18.0。IPA 下载地址来自上游项目目录，安装前建议核对发布页。",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.3.3",
+          "date": "2026-12-07T00:00:00Z",
+          "downloadURL": "https://github.com/xsxs18-dev/FileManager/releases/download/build-27/FileManager-unsigned.ipa",
+          "localizedDescription": "上游目录记录版本 1.3.3；最低系统版本 iOS 18.0。",
+          "minOSVersion": "18.0"
+        }
+      ]
+    },
+    {
+      "name": "Filos",
+      "bundleIdentifier": "com.jbdotparty.filos",
+      "developerName": "jailbreak.party",
+      "localizedDescription": "Open-source developer-focused file manager 最低系统版本：iOS 15.0。IPA 下载地址来自上游项目目录，安装前建议核对发布页。",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.1",
+          "date": "2026-12-07T00:00:00Z",
+          "downloadURL": "https://github.com/jailbreakdotparty/Filos/releases/download/0.1/Filos_0.1_release.ipa",
+          "localizedDescription": "上游目录记录版本 0.1；最低系统版本 iOS 15.0。",
+          "minOSVersion": "15.0"
+        }
+      ]
+    }
+  ]
+}
